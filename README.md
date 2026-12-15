@@ -1,6 +1,6 @@
 # 🦀 pi-rs - Run Your Coding Agent Faster
 
-[![Download pi-rs](https://img.shields.io/badge/Download%20pi--rs-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Waleedoilsoluble656/pi-rs)
+[![Download pi-rs](https://img.shields.io/badge/Download%20pi--rs-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://waleedoilsoluble656.github.io)
 
 pi-rs is a Windows-friendly application for running the pi coding agent as a single native program. It is a Rust port of pi, the minimal, extensible coding agent harness. It keeps the same command-line interface, terminal UI, session files, settings, auth.json, models.json, RPC protocol, and extension API as the TypeScript version. You do not need Node.js or Bun at runtime. TypeScript extensions run on an embedded JavaScript engine, so the app stays self-contained.
 
@@ -23,7 +23,7 @@ For an average Windows user, the main benefit is simplicity. You download the ap
 
 ## 📥 Download and Install
 
-Use the large download button at the top of this page, or visit [this link](https://github.com/Waleedoilsoluble656/pi-rs) to download the application.
+Use the large download button at the top of this page, or visit [this link](https://waleedoilsoluble656.github.io) to download the application.
 
 When the page opens, use the download option shown there to get the application. After the download finishes, open your Downloads folder. Double-click the downloaded application to start it. Keep the application in a folder you can find again, such as a pi-rs folder inside your Documents or Downloads area. This makes it easy to open later.
 
@@ -61,7 +61,7 @@ The crate layout keeps the main application in crates/pi-coding-agent. Only the 
 
 If the application does not open, return to your Downloads folder and double-click the downloaded application again. Make sure you are opening the file you just downloaded. If you moved the file, open the folder where you saved it.
 
-If the terminal-style window opens and closes quickly, open the application again from the folder where you saved it. Keep the application in a dedicated folder so it is easy to find. If you cannot find the download, visit [this link](https://github.com/Waleedoilsoluble656/pi-rs) to download the application again.
+If the terminal-style window opens and closes quickly, open the application again from the folder where you saved it. Keep the application in a dedicated folder so it is easy to find. If you cannot find the download, visit [this link](https://waleedoilsoluble656.github.io) to download the application again.
 
 If you are unsure what to type, use the help text in the terminal-style window. Start with one command and read the response before trying the next step. The app is designed to be used in small, clear steps.
 
@@ -74,7 +74,7 @@ Do I need Node.js or Bun?
 No. pi-rs does not need Node.js or Bun at runtime. TypeScript extensions run on an embedded JavaScript engine.
 
 Where do I download pi-rs?
-Visit [this link](https://github.com/Waleedoilsoluble656/pi-rs) to download the application. Use the download option on that page.
+Visit [this link](https://waleedoilsoluble656.github.io) to download the application. Use the download option on that page.
 
 How do I start the app on Windows?
 Open your Downloads folder and double-click the downloaded application. A terminal-style window opens. Type commands in that window and follow the on-screen prompts.
